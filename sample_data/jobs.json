@@ -1,0 +1,5 @@
+[
+  {"source":"demo","source_id":"1","title":"Software Engineer","company":"Acme","location":"San Francisco, CA","workplace_type":"Hybrid","salary_min":130000,"salary_max":170000,"skills":["Python","PostgreSQL","Docker"]},
+  {"source":"demo","source_id":"2","title":"Data Engineer","company":"Northstar","location":"Remote","workplace_type":"Remote","salary_min":120000,"salary_max":160000,"skills":["Python","Spark","SQL"]},
+  {"source":"demo-copy","source_id":"3","title":" Software  Engineer ","company":"ACME","location":"San Francisco CA","workplace_type":"onsite","skills":["Python"]}
+]
